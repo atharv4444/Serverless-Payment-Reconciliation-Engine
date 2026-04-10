@@ -10,3 +10,12 @@ receiver_bundle/
 lambda_bundle*.zip
 receiver_bundle*.zip
 reconciler_layer.zip
+
+# Local "clean_*" packaging scratch
+clean_engine/
+clean_receiver/
+clean_*.zip
+
+# Local frontend build outputs
+frontend/.next/
+frontend/node_modules/
